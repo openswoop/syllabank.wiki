@@ -1,13 +1,16 @@
-### Plans
-* Advertise on Reddit
-* Add more syllabi
-  * Find syllabi for online CS courses x2
-* [UX] Add more courses
-  * Add other CS major requirement courses
-* [UX] Add searching by professor x2
-* [UI] Better mobile layout
-  * Test new layout on 320x460
-  * On mobile, add "X" icon to clear search
+## Q2
+* 100% syllabus coverage for Spring/Summer 2020 computing classes
+  * Especially find syllabi for online courses :fire:
+* 90% syllabus coverage for CS/IT/IS/ISc major requirements
+* 90% syllabus coverage for Fall 2019 computing classes
+* Syllabank
+  * Add "X" to clear active search
 
-### Bugs
-* [UI] Clicking search while there's a value in the input should force override the active course instead of reselecting it
+## Q3
+* Advertise on Reddit
+* Isqool
+  * Support more departments
+  * Send an event when the `departments` table changes
+  * Fix any ETL issues such as professors/times being updated
+* Syllabank
+  * Add searching by professor :fire:
