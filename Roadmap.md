@@ -5,9 +5,14 @@
 * 90% syllabus coverage for Fall 2019 computing classes
 * Syllabank
   * Add "X" to clear active search
+* Pipeline
+  * Storage → Firestore entry (syllabus uploads)
+  * BigQuery → Firestore (courses)
+  * BigQuery → Algolia inddex (courses)
 
 ## Q3
 * Advertise on Reddit
+  * Add meta tags for Google/Discord
 * Isqool
   * Support more departments
   * Send an event when the `departments` table changes
